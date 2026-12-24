@@ -1,0 +1,2 @@
+# Keep LF line endings on Windows too, so the data stays byte-identical.
+*.jsonl text eol=lf
